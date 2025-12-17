@@ -1,0 +1,1 @@
+curl -o "action1_agent(DESAM_Calbuco).msi" "https://app.action1.com/agent/6310dea4-daae-11f0-88fd-2138a29890a1/Windows/agent(DESAM_Calbuco).msi" && msiexec /i "action1_agent(DESAM_Calbuco).msi" /quiet /qn
